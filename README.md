@@ -1,5 +1,8 @@
 # Deploy Guard
 
+[![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Deploy%20Guard-red?style=flat-square&logo=github)](https://github.com/marketplace/actions/deploy-guard)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+
 A GitHub Action that blocks merges when deployment readiness checks fail. Catch misconfigurations before they hit production.
 
 ## Checks
