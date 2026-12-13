@@ -1,3 +1,30 @@
+# OS files
 .DS_Store
+Thumbs.db
+
+# Editor swap / backup files
 *.swp
 *.swo
+*~
+*.bak
+
+# IDE directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Test artifacts
+/tmp/deploy-guard-*.result
+
+# Environment and secrets (never commit these)
+.env
+.env.local
+.env.*.local
+
+# Node (in case of future tooling)
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
