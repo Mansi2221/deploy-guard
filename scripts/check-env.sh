@@ -12,7 +12,7 @@ if [ ! -f "$ENV_EXAMPLE" ]; then
 fi
 
 # Extract variable names from .env.example
-EXPECTED_VARS=$(grep -E '^[A-Z_][A-Z0-9_]*=' "$ENV_EXAMPLE" | cut -d= -f1 | sort -u)
+EXPECTED_VARS=$(grep -E '^[A-Z_][A-Z0-9_]*=' "$ENV_EXAMPLE" | cut -d= -f1 | sort -u) || true
 
 if [ -z "$EXPECTED_VARS" ]; then
   echo "PASS" > "$RESULT_FILE"
