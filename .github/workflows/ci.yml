@@ -20,3 +20,14 @@ jobs:
         run: find . -name "*.sh" -not -path "./node_modules/*" | xargs shellcheck --severity=warning || true
       - name: Verify action.yml exists
         run: test -f action.yml && echo "action.yml found" || echo "action.yml missing"
+
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run check-secrets tests
+        run: bash tests/test-check-secrets.sh
+      - name: Run check-env tests
+        run: bash tests/test-check-env.sh
+      - name: Run check-docker tests
+        run: bash tests/test-check-docker.sh
